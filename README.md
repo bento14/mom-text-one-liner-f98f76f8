@@ -1,0 +1,22 @@
+# Mom Just Learned to Text: The One-Liner
+
+Entry for the Make.fun bounty
+`u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8`:
+the funniest one-line text a mom sends right after learning to text,
+120 characters at most.
+
+The line: Mom is at the store, the shopping list is trapped in the
+phone she is texting on, so she is buying one of everything — and
+her kid is paying. All caps, bare sign-off, second punch last.
+
+Run it:
+
+```sh
+python3 -P -s main.py
+cat /output/entry.txt
+```
+
+`CANDIDATES.md` holds the 25 candidates, the sliced rubric gate
+(C1–C5 per the judge brief), the head-to-head, and the 5-pass edit.
+
+License: MIT.
