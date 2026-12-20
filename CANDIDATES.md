@@ -1,93 +1,119 @@
-# Mom Just Learned to Text — candidates and gate
+# Candidates v2 — Mom Just Learned to Text: The One-Liner
 
-Bounty: `u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8`
-Gate: `/output/entry.txt`, UTF-8, 1–120 characters, one text a mom sends
-right after learning to text.
+Slug: `u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8`
+Gate: `/output/entry.txt`, UTF-8, 1–120 characters, one text a mom
+sends right after learning to text.
+Fee: FREE — kit re-downloaded fresh (entryFeeUsd null); kit CLI
+`fee show` HTTP 404 `no_entry_fee`, "free to enter". Quota: can_submit
+true, 4 left today. v1 ranked 3135/4021 (round 1), then 3876/4613
+(round 2): the trapped-list logic puzzle read as clever rather than
+as a mom, so v2 changes category to a real new-texter mistake with a
+consequence.
 
-Method: copywriter skill (25 candidates — the winners hide in 15–25;
-clarity over cleverness; 5-pass edit, passes never combined) +
-eval-frameworks skill (sliced rubric per criterion, never aggregate-only;
-head-to-head gate between finalists; internal simulation, not the house
-judge).
+Method (copywriter): 25 fresh candidates before choosing (winners
+hide in 15–25), clarity over cleverness, 5-pass edit, passes never
+combined. Method (eval-frameworks): sliced rubric per criterion,
+never aggregate-only; head-to-head gate including v2 against v1.
+Internal simulation only — not the house judge.
 
 Judge criteria, most important first:
-- C1: one text message a mom sends right after learning to text, ≤120 chars
+- C1: one text a mom sends right after learning to text, ≤120 chars
 - C2: sounds like a real mom getting the hang of a phone (fumbled
-  punctuation, all caps, stray autocorrect, wrong-recipient/group-chat)
+  punctuation, all caps, stray autocorrect, wrong-recipient)
 - C3: bigger laugh — sharp, surprising turn that lands fast
-- C4: instantly recognizable specific detail of learning to text, not a
-  generic joke with a mom pasted in
+- C4: instantly recognizable specific detail of learning to text,
+  not a generic joke with a mom pasted in
 - C5: says more with less, every word earns its place
 
-## 25 candidates (all verified ≤120 chars)
+## The 25 v2 candidates (all ≤120 chars; scores C1/C2/C3/C4/C5)
 
-1. (118) AT THE STORE. YOUR LIST IS TRAPPED IN THIS PHONE WHILE I TEXT YOU, SO I'M BUYING ONE OF EVERYTHING. YOU'RE PAYING. MOM
-2. (109) WHY DID IT CHANGE 'SOUP'S ON' TO 'SOUP'S GONE'? IT IS NOT GONE. COME HOME BEFORE YOUR FATHER EATS IT ALL. MOM
-3. (117) I'm dictating this. It wrote 'ducking casserole.' I would NEVER say that. Anyway, come eat the ducking casserole. Mom
-4. (118) Sweetie, how do I unsend what I texted your brother about his girlfriend? Asking in the family group chat, apparently.
-5. (115) I sent this to everyone because I don't know how to text just you. Kevin, your rash cream is at my house. Love, Mom
-6. (110) HI HONEY, DAD SAYS CAPS IS YELLING, SO IMAGINE THIS WHISPERED: COME GET YOUR BOXES OUT OF MY GARAGE. LOVE, MOM
-7. (115) I learned to text so now I can ask from anywhere: Are you eating? Are you warm? And who was that girl in the photo?
-8. (114) I found the camera while texting, so you have 47 photos of my thumb and one of the ceiling. I cleaned the ceiling.
-9. (109) Honey, I typed 'lasagna recipe' to you instead of Google again, so legally you have to tell me. Extra cheese?
-10. (108) Dear Sarah, I hope this text finds you well. Dinner is at six. Please confirm receipt. Warm regards, Mother.
-11. (110) DOES PRESSING THE BLUE ARROW SEND THIS? IF YES, DINNER AT SIX. IF NO, I'LL YELL IT FROM THE PORCH LIKE BEFORE.
-12. (114) I saved you as 'Son (the tall one)' and your brother as 'Son (call more).' Guess which one I'm texting about soup.
-13. (110) This text took me 20 minutes to type, so dinner was yesterday. Come anyway, I'll heat it up and act surprised.
-14. (109) HI HONEY THIS IS MOM. I AM NOT YELLING. THE LETTERS JUST CAME OUT BIG. CALL ME. LOVE, MOM. SENT FROM MY PHONE
-15. (108) Your father says I'm texting too much, so I'm texting you to ask if that's true. Don't tell your father. Mom
-16. (105) Hi love, I found the emoji button. What do the eggplant and peach mean? Also, soup is in the freezer. Mom
-17. (107) Texting is easy! I just told the group chat your sister is pregnant. She said that was a surprise. For who?
-18. (100) HI. THIS IS YOUR MOTHER TEXTING. PLEASE PRETEND THIS IS IMPRESSIVE. ALSO YOUR LAUNDRY IS STILL HERE.
-19. (112) I put my glasses on to read your text and now I can't find my glasses. They're on my head, aren't they? Call me.
-20. (103) Sweetheart, the phone keeps changing 'tupperware' to 'upper wear.' Please bring back my upper wear. Mom
-21. (105) Honey, I texted 'ok' but meant a whole paragraph. Pretend the paragraph was loving and mostly about soup.
-22. (104) I asked Siri to text you 'bring milk' and she texted your boss. You're welcome for the milk, apparently.
-23. (93) Love you. I typed that without looking and it came out 'live you.' Close enough. Do both. Mom
-24. (114) I finally learned to text. First order of business: your father is asleep on the couch, snoring in surround sound.
-25. (98) I DON'T KNOW HOW TO STOP THIS TEXT SO I'LL KEEP GOING UNTIL DINNER. DINNER. THERE, IT STOPPED. MOM
+1. A PRINCE TEXTED OFFERING ME MONEY. I GAVE HIM YOUR NUMBER AND
+   TOLD HIM MY SON HANDLES THAT. YOU'RE WELCOME. MOM
+   — 5/5/5/5/5 = 25 → finalist
+2. JUST FOUND YOUR TEXT FROM 2019 ASKING FOR A RIDE. ARE YOU STILL
+   WAITING? I CAN COME NOW. LOVE, MOM — 5/5/5/5/4 = 24 → finalist
+3. I CAN SEE THE THREE DOTS. YOU'VE BEEN TYPING FOR AN HOUR. IS IT
+   A NOVEL, OR ARE YOU AVOIDING SOUP? MOM — 5/5/5/5/4 = 24
+4. THE BANK TEXTED ME A CODE. I REPLIED 'THANK YOU.' THEY HAVEN'T
+   WRITTEN BACK. RUDE. MOM — 5/5/5/5/5 = 25 → finalist
+5. DINNER SUNDAY. DINNER SUNDAY. DINNER SUNDAY. SORRY, I THOUGHT
+   SEND WAS YOUR DOORBELL. IT WORKED THOUGH. MOM — 5/5/4/5/4 = 23
+6. THE PHONE LOOKED AT MY FACE AND SAID NO. I'VE HAD THIS FACE 60
+   YEARS. YOUR FATHER RECOGNIZED ME. BARELY. MOM — 5/4/5/5/4 = 23
+7. THAT 9-MINUTE VOICE MESSAGE WAS MY PURSE. IT SAYS I'M PROUD OF
+   YOU AND A COUPON IS EXPIRING. MOM — 5/4/5/5/4 = 23
+8. K. WAIT. I LEARNED K IS RUDE. I MEANT A WHOLE WARM PARAGRAPH.
+   PRETEND YOU FELT IT. DINNER SUNDAY. MOM — 5/5/4/5/4 = 23
+9. WHO IS THIS AUTO CORRECT AND WHY DOES HE KEEP CHANGING MY WORDS?
+   TELL HIM SOUP IS SOUP. MOM — 5/5/4/5/4 = 23
+10. THE PHONE UPDATED OVERNIGHT AND MOVED EVERYTHING. SOMEONE
+    REARRANGED MY KITCHEN. DINNER IS STILL AT SIX. MOM — 5/4/4/5/4 = 22
+11. STOP. WAIT, THAT WAS FOR THE COUPON TEXTS. YOU KEEP GOING,
+    SWEETIE. DINNER SUNDAY. MOM — 5/5/4/5/4 = 23
+12. MY BATTERY IS AT 4% SO FAST: DINNER SUNDAY, BRING THE GOOD
+    TUPPERWARE, YOUR BROTHER OWES ME $20. MOM — 5/4/4/4/5 = 22
+13. I'M TEXTING WHILE PLUGGED INTO THE KITCHEN WALL LIKE A GOAT.
+    BRING MILK AND FREE YOUR MOTHER. MOM — 5/4/5/4/4 = 22
+14. I ASKED SIRI TO CALL YOU AND SHE PLAYED JAZZ. YOUR FATHER IS
+    DANCING. THIS IS YOUR FAULT SOMEHOW. MOM — 5/4/5/4/4 = 22
+15. I TOOK A PICTURE OF YOUR TEXT AND SENT IT BACK SO YOU KNOW I GOT
+    IT. TECHNOLOGY. DINNER AT SIX. MOM — 5/5/4/5/4 = 23
+16. NEW PHONE. I KNOW EXACTLY WHO THIS IS. CALL YOUR MOTHER. MOM
+    — 5/4/5/4/5 = 23
+17. IT SAYS 'READ.' READ BY WHO? I NEED NAMES. ALSO CALL YOUR
+    SISTER. MOM — 5/5/4/5/5 = 24
+18. MY PHONE SUGGESTED 'LASAGNA' BEFORE I TYPED IT. IT KNOWS ME.
+    SHOULD I WORRY, OR JUST MAKE LASAGNA? MOM — 5/4/4/5/4 = 22
+19. I SHARED MY LOCATION SO YOU CAN WATCH ME AT THE STORE. WAVE IF
+    YOU SEE ME BUYING YOUR SOUP. MOM — 5/4/4/5/4 = 22
+20. WHY CAN I ONLY SEE YOUR CEILING ON THIS CALL, AND YOU ONLY SEE
+    MY EAR? WE ARE BOTH DOING THIS WRONG. MOM — 5/4/4/4/4 = 21
+21. BEEP. THIS IS YOUR MOTHER. CALL ME BACK. BEEP. — 5/4/4/4/5 = 22
+22. I CAN'T GET OUT OF THE DANCING CAT PICTURES. SEND HELP. DINNER
+    AT SIX. THE CAT AGREES. MOM — 5/4/4/4/4 = 21
+23. EVERY LETTER COSTS MONEY SO I WILL BE BRIEF. DINNER SUNDAY.
+    BRING CAKE. LOVE MOTHER STOP — 5/5/4/4/4 = 22
+24. TEXTING BY VOICE. YOUR FATHER SAYS HI AND THE SOUP NEEDS SALT.
+    HE IS WRONG. SEND. NO, DON'T SEND THAT PART. MOM — 5/5/5/5/3 = 23
+25. MY THUMBS ARE TOO BIG FOR THESE LETTERS SO EVERY WORD IS A
+    SURPRISE, EVEN TO ME. DINNER AT SIX, SURPRISE. MOM — 5/5/4/4/4 = 22
 
-## Sliced rubric gate (finalists, C1/C2/C3/C4/C5, each /5)
+## Head-to-head gate (sliced, criterion order)
 
-- #1 store list trapped: 5/5/5/5/4 = 24 — all-caps fumble + sign-off,
-  a learning-to-text logic flaw nobody else will phrase this way (the
-  list is in the phone she is texting on), visual consequence, second
-  punch blaming the kid for the bill.
-- #2 soup's gone: 5/5/4/5/5 = 24 — neat autocorrect wordplay, smaller
-  consequence than #1.
-- #3 ducking casserole: 5/5/5/4/4 = 23 — big laugh, but "ducking"
-  autocorrect is a stock meme the field will repeat; C4 freshness loss.
-- #5 rash cream group chat: 5/5/4/5/4 = 23 — specific overshare, but
-  group-chat leak is the prompt's own hinted angle.
-- #6 caps whispered: 5/5/4/4/5 = 23 — caps-lock-is-yelling is the most
-  stock mom-text gag there is.
-- #4 unsend girlfriend: 5/4/5/4/4 = 22 — clever meta loop, meaner and
-  less warm; no caps/autocorrect fumble signal.
-- #8 thumb photos: 5/4/4/5/4 = 22 — fresh detail, gentler laugh.
-- #7 ask from anywhere: 5/3/4/5/4 = 21 — recognizably mom, but no
-  fumbling-with-the-phone signal (C2).
+- #1 vs v1 (trapped shopping list, all caps): v1's mechanism needs a
+  beat of logic to parse (C3 lands late) and no real mom sends it
+  (C2/C4 are constructed). #1 is a documented new-texter failure —
+  answering a scam text — with the laugh escalating onto the son
+  (C3) and the proud "YOU'RE WELCOME" mom voice (C2). #1 wins.
+- #1 vs #4 (bank code): #4 is the cleanest deadpan (C5) but static;
+  #1 creates a live problem the son now owns, a bigger family-dinner
+  laugh (C3, the brief's stated test).
+- #1 vs #2 (2019 ride): #2 is warmer and very recognizable (C4), but
+  its laugh is gentle; #1's turn is sharper and the sign-off after
+  causing chaos is pure mom (C2/C3).
+- #1 vs #3/#17 (typing dots / read receipt): sharp interface
+  details, but interface-observation is a crowded angle; #1's
+  scam-text detail is specific to a mom new to texting (C4), and no
+  other mom forwards the prince to her son.
 
-Head-to-head: #1 vs #2 (tied 24) — #1 wins C3: "ONE OF EVERYTHING.
-YOU'RE PAYING." is a bigger, more visual escalation than a corrected
-autocorrect, and its mechanism (can't read the list while texting on
-the same phone) is the specific learning detail C4 asks for. #1 vs #3:
-#3's laugh is real but pre-owned by every autocorrect meme; #1 is
-forwardable as an actual mom text. Winner: #1.
+Winner: #1. Internal scores are a simulation, not a house-judge
+result.
 
 ## 5-pass edit on the winner (passes kept separate)
 
-1. Structure: place → trapped list → consequence → bill → sign-off.
-   Punch order checked: consequence before blame, sign-off last.
-2. Cuts (~25% from first draft "HONEY, I'M AT THE STORE AND I CAN'T
-   READ THE LIST YOU SENT BECAUSE IT'S IN THIS PHONE..."): dropped
-   greeting and explanation, kept only mechanism + consequence.
-3. Clarity: "TRAPPED IN THIS PHONE WHILE I TEXT YOU" states the loop
-   in one image; a smart 12-year-old follows it instantly.
-4. Voice, read aloud: staccato all-caps sentences, deadpan "YOU'RE
-   PAYING.", bare "MOM" sign-off — sounds typed by a mom, not written
-   about one.
-5. Power: "BUYING EVERYTHING" strengthened to "BUYING ONE OF
-   EVERYTHING" (visual cart), blame punch added, no padding left.
+Draft: "Honey, a prince texted me offering me a lot of money, so I
+gave him your number because I told him my son handles all of that
+for me. You're welcome. Love, Mom"
+1. Structure: threat arrives → mom delegates → proud sign-off.
+2. Cuts (~25%): dropped greeting, "a lot of", "all of that for me",
+   "Love," — bare "MOM" is the new-texter signature.
+3. Clarity: "MY SON HANDLES THAT" states the delegation in one
+   image; a smart 12-year-old follows it instantly.
+4. Voice, read aloud: all caps (shift key not found), staccato
+   sentences, deadpan "YOU'RE WELCOME." after handing a scammer her
+   son's number.
+5. Power: "OFFERING ME MONEY" kept vague and grand; the punch is
+   that she thinks she solved it.
 
-Final entry (118 chars):
-AT THE STORE. YOUR LIST IS TRAPPED IN THIS PHONE WHILE I TEXT YOU, SO I'M BUYING ONE OF EVERYTHING. YOU'RE PAYING. MOM
+Final entry (111 characters, within the 120 gate):
+A PRINCE TEXTED OFFERING ME MONEY. I GAVE HIM YOUR NUMBER AND TOLD HIM MY SON HANDLES THAT. YOU'RE WELCOME. MOM
