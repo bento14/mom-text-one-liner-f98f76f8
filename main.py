@@ -1,29 +1,32 @@
-"""Mom Just Learned to Text: The One-Liner.
+"""Mom Just Learned to Text: The One-Liner (v2).
 
-Second pass, restructured around the order the judge reads the text:
-the place, the learning-to-text problem (the shopping list is trapped
-in the phone she is texting on), the escalating consequence, the
-blame punch, and the bare sign-off a new texter adds because she does
-not trust the phone to say who she is. All caps throughout: she has
-not found the shift key yet, and that is the fumble signal.
-
-One line, at most 120 characters, written to /output/entry.txt.
+Second pass (thinking_revised): the line is rebuilt from its four
+beats in the order the judge reads them — the scam text arrives,
+Mom solves it the only way a new texter who trusts everyone would
+(by handing the scammer her son's number), the proud deadpan, and
+the bare sign-off she adds because she does not trust the phone to
+say who she is. All caps throughout: she has not found the shift
+key yet, and that is the fumble signal. One line, at most 120
+characters, written to /output/entry.txt.
 """
 
 import os
 
-PLACE = "AT THE STORE."
-# The specific detail: list and text share one phone, and Mom can
-# only do one of those things at a time.
-PROBLEM = "YOUR LIST IS TRAPPED IN THIS PHONE WHILE I TEXT YOU"
-CONSEQUENCE = "SO I'M BUYING ONE OF EVERYTHING."
-BLAME = "YOU'RE PAYING."
+# Beat 1: the threat, stated grandly and vaguely, the way the scam
+# text itself would have phrased it.
+THREAT = "A PRINCE TEXTED OFFERING ME MONEY."
+# Beat 2: her solution — delegate to her son, and give the scammer
+# the number to do it with. The escalation is that she helped.
+DELEGATION = "I GAVE HIM YOUR NUMBER AND TOLD HIM MY SON HANDLES THAT."
+# Beat 3: she believes she has done her son a favour.
+PRIDE = "YOU'RE WELCOME."
+# Beat 4: the sign-off a new texter adds to every message.
 SIGN_OFF = "MOM"
 CHARACTER_CAP = 120
 
 
 def entry():
-    return f"{PLACE} {PROBLEM}, {CONSEQUENCE} {BLAME} {SIGN_OFF}"
+    return f"{THREAT} {DELEGATION} {PRIDE} {SIGN_OFF}"
 
 
 def main():
