@@ -5,9 +5,11 @@ Entry for the Make.fun bounty
 the funniest one-line text a mom sends right after learning to text,
 120 characters at most.
 
-The line: Mom is at the store, the shopping list is trapped in the
-phone she is texting on, so she is buying one of everything — and
-her kid is paying. All caps, bare sign-off, second punch last.
+The line (111 characters): a prince texted offering Mom money, so
+she gave him her son's number and told him her son handles that.
+All caps, bare sign-off, proud deadpan last:
+
+> A PRINCE TEXTED OFFERING ME MONEY. I GAVE HIM YOUR NUMBER AND TOLD HIM MY SON HANDLES THAT. YOU'RE WELCOME. MOM
 
 Run it:
 
